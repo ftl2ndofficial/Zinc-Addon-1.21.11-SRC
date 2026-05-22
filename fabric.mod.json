@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "zinc",
+  "version": "1.21.11",
+  "name": "zinc",
+  "description": "An Optimization mod",
+  "authors": [
+    "vrzt"
+  ],
+  "contact": {
+    "discord": "https://discord.gg/TCQDpG8ByY"
+
+  },
+  "license": "GPL-3.0",
+  "icon": "assets/template/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.vrzt.zinc.ZincAddon"
+    ]
+  },
+  "mixins": [
+    "mixin.json"
+  ],
+
+
+  "custom": {
+    "meteor-client:color": "225,25,25",
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://discord.gg/TCQDpG8ByY"
+      }
+    }
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": [ "1.21.11" ],
+    "meteor-client": "*"
+  }
+
+}
